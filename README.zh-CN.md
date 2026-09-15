@@ -215,5 +215,3 @@ python3 scripts/inventory.py /absolute/project/root > /tmp/docs-inventory.json
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
 
 三份 README 描述同一个技能。执行指令与参考文件以英语维护，不提供按语言分开的检查引擎。更新翻译时，请同步示例、安装步骤与局限说明。
-
-呈现方式参考：[Ponytail](https://github.com/DietrichGebert/ponytail) 的清晰品牌表达与前后对比，以及 [Kill AI Slop](https://github.com/yetone/kill-ai-slop) 的具体示例和直接的安装说明。Firecracker 使用自己的烟花主题与图形，与这两个项目没有关联关系。
