@@ -215,5 +215,3 @@ This inventories candidates only. Codex performs the semantic review. The scanne
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
 
 The three READMEs describe one shared skill. Runtime instructions and reference files are maintained in English; there are no separate language-specific engines. Keep examples, installation steps and limits aligned when updating translations.
-
-Presentation references: [Ponytail](https://github.com/DietrichGebert/ponytail) for clear branding and before/after storytelling; [Kill AI Slop](https://github.com/yetone/kill-ai-slop) for concrete examples and direct installation guidance. Firecracker uses its own fireworks identity and artwork. No affiliation is implied.
