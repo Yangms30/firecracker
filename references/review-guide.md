@@ -18,6 +18,8 @@ Scanner counts describe discovery, not audit completeness. Known documentation s
 
 ## Findings
 
+For a consequential claim in a partially reviewed document, record its source section or line, the evidence compared, and the outcome or remaining gap. For example, checking a stream's registered path leaves its response format unchecked until the producer or consumer evidence addresses it. Include such open comparisons in the handoff.
+
 Record a stable topic-based ID, category/severity, applicable scope, source excerpts and locations, authority evidence, consequence, proposed/applied patch and verification. High severity means behavior/contract/permission conflict; medium means consequential ambiguity or missing propagation; low means naming/reference issues without behavioral impact. Severity and confidence are separate. For omissions cite the accepted change plus why that document must cover it.
 
 Reasoning boundaries:
