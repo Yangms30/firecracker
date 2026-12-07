@@ -215,3 +215,7 @@ This inventories candidates only. Codex performs the semantic review. The scanne
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
 
 The three READMEs describe one shared skill. Runtime instructions and reference files are maintained in English; there are no separate language-specific engines. Keep examples, installation steps and limits aligned when updating translations.
+
+## License
+
+Firecracker is licensed under the [MIT License](LICENSE).

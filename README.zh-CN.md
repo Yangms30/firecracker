@@ -215,3 +215,7 @@ python3 scripts/inventory.py /absolute/project/root > /tmp/docs-inventory.json
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
 
 三份 README 描述同一个技能。执行指令与参考文件以英语维护，不提供按语言分开的检查引擎。更新翻译时，请同步示例、安装步骤与局限说明。
+
+## 许可证
+
+Firecracker 采用 [MIT 许可证](LICENSE)。

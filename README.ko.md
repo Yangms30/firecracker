@@ -215,3 +215,7 @@ python3 scripts/inventory.py /absolute/project/root > /tmp/docs-inventory.json
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
 
 세 README는 하나의 공통 스킬을 설명합니다. 실행 지침과 참조 파일은 영어로 관리하며, 언어별로 다른 검사 엔진을 만들지 않습니다. 번역을 수정할 때는 예시·설치 방법·한계도 함께 맞춰주세요.
+
+## 라이선스
+
+Firecracker는 [MIT 라이선스](LICENSE)에 따라 배포됩니다.
