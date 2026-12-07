@@ -37,6 +37,8 @@ Read all in-scope document content in bounded sections. Searches or summaries al
 
 ## Map the project and understand implementation
 
+When ordering a large audit, give early attention to in-scope instructions people execute or build against: setup commands, rollout acceptance criteria, rollback effects and current public API contracts. Use the [implementation guide](references/implementation-and-planning.md#operational-instructions-and-api-contracts) for these checks. If the audit ends with any of these claims unchecked, identify the claim and the missing comparison.
+
 Before cross-document conclusions, show a compact orientation: candidate document total by folder/type, major document directories and tentative roles, relevant source modules, and exclusions. Distinguish candidate counts from confirmed documentation and from completed review. Use filenames and folder paths as hypotheses; confirm or revise roles from content.
 
 Read [references/implementation-and-planning.md](references/implementation-and-planning.md) for implementation evidence and change planning. Establish entrypoints, major feature flows, API boundaries, persistence, asynchronous jobs, configuration and relevant tests. For each behavior documented by in-scope documents, trace the applicable path far enough to explain actual conditions and side effects; search results and function names alone are insufficient. Inspect caller and callee boundaries, not only the endpoint or UI.

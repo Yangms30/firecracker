@@ -11,6 +11,12 @@ Follow applicable paths such as UI → API → service → queue → worker → 
 
 Record what is checked out and what environment configuration is known without exposing secret values. Static code supports a statement about the inspected implementation; passing tests support only the exercised cases. Deployment claims need deployment evidence. A test name, mock or commented implementation is not proof of live behavior.
 
+## Operational instructions and API contracts
+
+- **Setup and rollout.** Follow a documented command through the configuration or migration it selects. Compare the named items and quantities the procedure applies with those its acceptance check actually verifies. A smaller required subset can be intentional when the runbook explains the difference.
+- **Rollback.** For a promise such as “disabling this stops all calls,” identify what the switch gates. Trace other applicable entrypoints, background consumers and already queued work far enough to distinguish effects that stop from effects that can continue. Record configuration and release conditions. Source inspection can establish this boundary without executing a rollback.
+- **Current API contracts.** Compare the documented method and full path with route registration, including mount prefixes and dynamic registration. For streaming responses, compare the promised format with the server's media type and framing and, when available, the client's parser. A route inventory can surface candidates. Check the original declaration, target revision and whether the contract describes planned work before reporting a mismatch.
+
 ## Interpret disagreements
 
 | Evidence | Treatment |
